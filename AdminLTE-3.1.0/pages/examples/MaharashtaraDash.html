@@ -372,15 +372,15 @@
                             <span class="brand-accent">MTSKP</span> <span class="brand-dark">Solar Beneficiary Dashboard</span>
                         </h1>
                         <p class="hero-subtitle">Mukhyamantri Saur Krushi Pump Yojana &bull; Circle wise Detail JSR Progress, Material Supply &amp; RMS Telemetry</p>
-                        <div class="d-flex flex-wrap align-items-center gap-2 mt-2">
-                            <span class="badge bg-white text-primary border shadow-sm px-2.5 py-1.5 fw-bold" style="font-size: 10.5px;">
-                                <i class="bi bi-check-circle-fill text-success me-1"></i> TENDER NO: T-02
+                        <div class="hero-meta-badges-wrap">
+                            <span class="hero-meta-badge">
+                                <i class="bi bi-check-circle-fill text-success"></i> TENDER NO: T-02
                             </span>
-                            <span class="badge bg-white text-dark border shadow-sm px-2.5 py-1.5 fw-bold" style="font-size: 10.5px;">
-                                <i class="bi bi-person-badge-fill text-primary me-1"></i> VENDOR: SAI BABUJI PROJECTS PVT. LTD.
+                            <span class="hero-meta-badge">
+                                <i class="bi bi-person-badge-fill text-primary"></i> VENDOR: SAI BABUJI PROJECTS PVT. LTD.
                             </span>
-                            <span class="badge bg-white text-secondary border shadow-sm px-2.5 py-1.5" style="font-size: 10.5px;">
-                                <i class="bi bi-geo-alt-fill text-danger me-1"></i> ZONES: BARAMATI &amp; AKOLA
+                            <span class="hero-meta-badge">
+                                <i class="bi bi-geo-alt-fill text-danger"></i> ZONES: BARAMATI &amp; AKOLA
                             </span>
                         </div>
                         <div class="hero-accent-bar-bottom"></div>
@@ -1048,25 +1048,29 @@
                         <div class="chart-pipeline-card">
                             <div class="pipeline-header flex-wrap gap-2">
                                 <div>
-                                    <div class="d-flex align-items-center gap-2">
+                                    <div class="d-flex align-items-center flex-wrap" style="gap: 10px;">
                                         <h5 class="pipeline-title mb-0" id="mainTrendChartTitle">Monthly Solar Pump Installation &amp; Survey Trend</h5>
-                                       
+                                        <span class="badge rounded-pill" id="trendBadge" style="background:#dcfce7; color:#15803d; border:1px solid #bbf7d0; font-size: 11px; font-weight: 700; padding: 4px 10px;">
+                                            <i class="bi bi-graph-up-arrow me-1"></i>+18.4% MoM
+                                        </span>
                                     </div>
                                     <small class="text-muted" id="mainTrendChartSubtitle" style="font-size: 11px;">Month-on-Month Execution Run-Rate vs Survey Velocity &amp; Installation Trend (FY 2025-26)</small>
                                 </div>
-                                <div class="d-flex align-items-center gap-2">
-                                    <div class="d-flex align-items-center gap-1" role="group">
+                                <div class="d-flex align-items-center flex-wrap" style="gap: 12px;">
+                                    <div class="chart-period-group" role="group">
                                         <button type="button" class="chart-period-btn active" id="btnTrendMonth" onclick="switchMainChart('month')">
-                                            <i class="bi bi-calendar3 me-1"></i>Monthly Trend
+                                            <i class="bi bi-calendar3"></i> Monthly Trend
                                         </button>
                                         <button type="button" class="chart-period-btn" id="btnTrend6M" onclick="switchMainChart('6m')">
-                                            <i class="bi bi-clock-history me-1"></i>Last 6M
+                                            <i class="bi bi-clock-history"></i> Last 6M
                                         </button>
                                         <button type="button" class="chart-period-btn" id="btnTrendDivision" onclick="switchMainChart('division')">
-                                            <i class="bi bi-geo-alt me-1"></i>Division Wise
+                                            <i class="bi bi-geo-alt"></i> Division Wise
                                         </button>
                                     </div>
-                                    <span class="badge bg-primary text-white rounded-pill px-2.5 py-1 d-none d-sm-inline-block">Tender T-02</span>
+                                    <span class="chart-tender-badge d-none d-sm-inline-flex">
+                                        <i class="bi bi-file-earmark-check me-1 text-primary"></i> Tender T-02
+                                    </span>
                                 </div>
                             </div>
 
@@ -1312,7 +1316,7 @@
                         </div>
 
                         <!-- Live Action Controls -->
-                        <div class="d-flex align-items-center flex-wrap gap-2">
+                        <div class="table-header-controls">
                             <div class="table-search-wrap">
                                 <i class="bi bi-search search-icon"></i>
                                 <input type="text" id="searchTable1" class="table-search-input" placeholder="Search Consumer, Name, Village...">
@@ -1467,34 +1471,34 @@
                                 </tr>
 
                                 <!-- Row 3 (User Provided Exact Row 3) -->
-                                <tr data-circle="BARAMATI CIRCLE" data-hp="3" data-category="GENERAL" data-status="SYSTEM DETAILS SUBMITTED">
+                                <tr data-circle="BARAMATI CIRCLE" data-hp="5" data-category="GENERAL" data-status="SYSTEM DETAILS SUBMITTED">
                                     <td class="sticky-col col-sr fw-bold text-muted">3</td>
                                     <td class="sticky-col col-phase">
-                                        <span class="fw-bold text-primary">MK21141122619</span>
+                                        <span class="fw-bold text-primary">MT44211019</span>
                                     </td>
-                                    <td class="fw-bold text-dark">VAIJAYANTA PANDIT BANSUDE</td>
+                                    <td class="fw-bold text-dark">NAVNATH PANDIT RAUT</td>
                                     <td><span class="cat-pill cat-pill-general">GENERAL</span></td>
-                                    <td><span class="hp-chip hp-chip-3"><i class="bi bi-lightning-fill"></i> 3 HP</span></td>
+                                    <td><span class="hp-chip hp-chip-5"><i class="bi bi-lightning-fill"></i> 5 HP</span></td>
                                     <td>Baramati Circle</td>
                                     <td>Indapur</td>
-                                    <td>Malewadi (Palasdeo)</td>
+                                    <td>Malwadi</td>
                                     <td><span class="source-pill source-pill-well"><i class="bi bi-droplet"></i> Well</span></td>
-                                    <td>30m / 20ft</td>
-                                    <td>60m</td>
-                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle"></i> No Shadow</span></td>
+                                    <td>40m / 15ft</td>
+                                    <td>100m</td>
+                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle"></i> Clear (Y)</span></td>
                                     <td>
                                         <div class="net-chips-group">
                                             <span class="net-chip net-chip-yes" title="Jio Available">JIO</span>
-                                            <span class="net-chip net-chip-no" title="Airtel Not Available">AIR</span>
+                                            <span class="net-chip net-chip-yes" title="Airtel Available">AIR</span>
                                             <span class="net-chip net-chip-yes" title="Vi Available">VI</span>
-                                            <span class="net-chip net-chip-no" title="BSNL Not Available">BSNL</span>
+                                            <span class="net-chip net-chip-yes" title="BSNL Available">BSNL</span>
                                         </div>
                                     </td>
-                                    <td class="text-muted">—</td>
-                                    <td>Mr. Sharad Shahaji Dongare</td>
+                                    <td class="text-muted">9822451230</td>
+                                    <td>Mr. Swami Gavali</td>
                                     <td><span class="jsr-status-badge jsr-status-submitted"><i class="bi bi-check-circle-fill"></i> SYSTEM DETAILS SUBMITTED</span></td>
                                     <td class="text-center">
-                                        <button class="btn btn-sm btn-outline-primary py-1 px-2" onclick="openBeneficiaryModal('MK21141122619', 'VAIJAYANTA PANDIT BANSUDE', 'GENERAL', '3 HP', 'BARAMATI ZONE / BARAMATI CIRCLE', 'INDAPUR', 'MALEWADI(PALASDEO)', 'Well', '30m', '20ft', '30ft', '400 sq.ft', '60m', '18.2224433, 74.9051067', 'Mr. Sharad Shahaji Dongare', 'Husband (Pandit Bansude)', 'Y', 'N', 'Y', 'N', 'N/A', '2025-10-07 17:56:43', 'SYSTEM DETAILS SUBMITTED')">
+                                        <button class="btn btn-sm btn-outline-primary py-1 px-2" onclick="openBeneficiaryModal('MT44211019', 'NAVNATH PANDIT RAUT', 'GENERAL', '5 HP', 'BARAMATI ZONE / BARAMATI CIRCLE', 'INDAPUR', 'MALWADI', 'Well', '40m', '15ft', '40ft', '200 sq.ft', '100m', '18.1752400, 75.0013200', 'Mr. Swami Gavali', 'Relative (Pandit Raut)', 'Y', 'Y', 'Y', 'Y', '9822451230', '2025-09-19 15:30:00', 'SYSTEM DETAILS SUBMITTED')">
                                             <i class="bi bi-eye"></i> View
                                         </button>
                                     </td>
@@ -1504,18 +1508,18 @@
                                 <tr data-circle="BARAMATI CIRCLE" data-hp="5" data-category="GENERAL" data-status="SYSTEM DETAILS SUBMITTED">
                                     <td class="sticky-col col-sr fw-bold text-muted">4</td>
                                     <td class="sticky-col col-phase">
-                                        <span class="fw-bold text-primary">MT4420000458711</span>
+                                        <span class="fw-bold text-primary">MT44203112</span>
                                     </td>
-                                    <td class="fw-bold text-dark">PARVATI BAPU SHINDE</td>
+                                    <td class="fw-bold text-dark">HANMANT BABAN TATHE</td>
                                     <td><span class="cat-pill cat-pill-general">GENERAL</span></td>
                                     <td><span class="hp-chip hp-chip-5"><i class="bi bi-lightning-fill"></i> 5 HP</span></td>
                                     <td>Baramati Circle</td>
                                     <td>Indapur</td>
-                                    <td>Bawada</td>
+                                    <td>Navalwadi</td>
                                     <td><span class="source-pill source-pill-well"><i class="bi bi-droplet"></i> Well</span></td>
-                                    <td>50m / 13ft</td>
-                                    <td>190m</td>
-                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle"></i> No Shadow</span></td>
+                                    <td>40m / 15ft</td>
+                                    <td>100m</td>
+                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle"></i> Clear (Y)</span></td>
                                     <td>
                                         <div class="net-chips-group">
                                             <span class="net-chip net-chip-yes" title="Jio Available">JIO</span>
@@ -1524,11 +1528,11 @@
                                             <span class="net-chip net-chip-yes" title="BSNL Available">BSNL</span>
                                         </div>
                                     </td>
-                                    <td class="text-muted">9922195960</td>
-                                    <td>Mr. Rajendra Nivrutti Phadtare</td>
+                                    <td class="text-muted">9822156844</td>
+                                    <td>Ms. Priyanka Tathe</td>
                                     <td><span class="jsr-status-badge jsr-status-submitted"><i class="bi bi-check-circle-fill"></i> SYSTEM DETAILS SUBMITTED</span></td>
                                     <td class="text-center">
-                                        <button class="btn btn-sm btn-outline-primary py-1 px-2" onclick="openBeneficiaryModal('MT4420000458711', 'PARVATI BAPU SHINDE', 'GENERAL', '5 HP', 'BARAMATI ZONE / BARAMATI CIRCLE', 'INDAPUR', 'BAWADA', 'Well', '50m', '13ft', '40ft', '250 sq.ft', '190m', '17.9871466, 75.0031402', 'Mr. Rajendra Nivrutti Phadtare', 'Son (Shorbh Shinde)', 'Y', 'Y', 'Y', 'Y', '9922195960', '2025-10-07 17:54:34', 'SYSTEM DETAILS SUBMITTED')">
+                                        <button class="btn btn-sm btn-outline-primary py-1 px-2" onclick="openBeneficiaryModal('MT44203112', 'HANMANT BABAN TATHE', 'GENERAL', '5 HP', 'BARAMATI ZONE / BARAMATI CIRCLE', 'INDAPUR', 'NAVALWADI', 'Well', '40m', '15ft', '30ft', '200 sq.ft', '100m', '18.1341400, 74.9814400', 'Ms. Priyanka Tathe', 'Self (Pratibha Tathe)', 'Y', 'Y', 'Y', 'Y', '9822156844', '2025-09-20 11:20:00', 'SYSTEM DETAILS SUBMITTED')">
                                             <i class="bi bi-eye"></i> View
                                         </button>
                                     </td>
@@ -1538,65 +1542,65 @@
                                 <tr data-circle="BARAMATI CIRCLE" data-hp="3" data-category="GENERAL" data-status="SYSTEM DETAILS SUBMITTED">
                                     <td class="sticky-col col-sr fw-bold text-muted">5</td>
                                     <td class="sticky-col col-phase">
-                                        <span class="fw-bold text-primary">MT4420000463288</span>
+                                        <span class="fw-bold text-primary">MT44192008</span>
                                     </td>
-                                    <td class="fw-bold text-dark">NAVNATH MARUTI KOLEKAR</td>
+                                    <td class="fw-bold text-dark">NAVNATH DATTATRAY DESHMUKH</td>
                                     <td><span class="cat-pill cat-pill-general">GENERAL</span></td>
                                     <td><span class="hp-chip hp-chip-3"><i class="bi bi-lightning-fill"></i> 3 HP</span></td>
                                     <td>Baramati Circle</td>
                                     <td>Indapur</td>
-                                    <td>Warkute Bk.</td>
+                                    <td>Nimbhore</td>
                                     <td><span class="source-pill source-pill-well"><i class="bi bi-droplet"></i> Well</span></td>
-                                    <td>30m / 15ft</td>
-                                    <td>30m</td>
-                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle"></i> No Shadow</span></td>
+                                    <td>30m / 5ft</td>
+                                    <td>50m</td>
+                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle"></i> Clear (Y)</span></td>
                                     <td>
                                         <div class="net-chips-group">
                                             <span class="net-chip net-chip-yes" title="Jio Available">JIO</span>
                                             <span class="net-chip net-chip-yes" title="Airtel Available">AIR</span>
-                                            <span class="net-chip net-chip-no" title="Vi Not Available">VI</span>
-                                            <span class="net-chip net-chip-no" title="BSNL Not Available">BSNL</span>
+                                            <span class="net-chip net-chip-yes" title="Vi Available">VI</span>
+                                            <span class="net-chip net-chip-yes" title="BSNL Available">BSNL</span>
                                         </div>
                                     </td>
-                                    <td class="text-muted">—</td>
-                                    <td>Mr. Sharad Shahaji Dongare</td>
+                                    <td class="text-muted">9766541289</td>
+                                    <td>Mr. Chandrakant Bhimrao D</td>
                                     <td><span class="jsr-status-badge jsr-status-submitted"><i class="bi bi-check-circle-fill"></i> SYSTEM DETAILS SUBMITTED</span></td>
                                     <td class="text-center">
-                                        <button class="btn btn-sm btn-outline-primary py-1 px-2" onclick="openBeneficiaryModal('MT4420000463288', 'NAVNATH MARUTI KOLEKAR', 'GENERAL', '3 HP', 'BARAMATI ZONE / BARAMATI CIRCLE', 'INDAPUR', 'WARKUTE BK.', 'Well', '30m', '15ft', '30ft', '300 sq.ft', '30m', '18.2100867, 74.983935', 'Mr. Sharad Shahaji Dongare', 'Self', 'N', 'Y', 'Y', 'N', 'N/A', '2025-10-07 16:52:31', 'SYSTEM DETAILS SUBMITTED')">
+                                        <button class="btn btn-sm btn-outline-primary py-1 px-2" onclick="openBeneficiaryModal('MT44192008', 'NAVNATH DATTATRAY DESHMUKH', 'GENERAL', '3 HP', 'BARAMATI ZONE / BARAMATI CIRCLE', 'INDAPUR', 'NIMBHORE', 'Well', '30m', '5ft', '20ft', '200 sq.ft', '50m', '18.2033600, 74.9452800', 'Mr. Chandrakant Bhimrao D', 'Self (Dattatray B)', 'Y', 'Y', 'Y', 'Y', '9766541289', '2025-09-19 14:15:00', 'SYSTEM DETAILS SUBMITTED')">
                                             <i class="bi bi-eye"></i> View
                                         </button>
                                     </td>
                                 </tr>
 
                                 <!-- Row 6 (User Provided Exact Row 6) -->
-                                <tr data-circle="BARAMATI CIRCLE" data-hp="3" data-category="OBC" data-status="SYSTEM DETAILS SUBMITTED">
+                                <tr data-circle="BARAMATI CIRCLE" data-hp="3" data-category="GENERAL" data-status="SYSTEM DETAILS SUBMITTED">
                                     <td class="sticky-col col-sr fw-bold text-muted">6</td>
                                     <td class="sticky-col col-phase">
-                                        <span class="fw-bold text-primary">MT4420000546605</span>
+                                        <span class="fw-bold text-primary">MT44205144</span>
                                     </td>
-                                    <td class="fw-bold text-dark">SACHIN BALU SHENDE</td>
-                                    <td><span class="cat-pill cat-pill-obc">OBC</span></td>
+                                    <td class="fw-bold text-dark">DADASO DASHRATH KULKARNI</td>
+                                    <td><span class="cat-pill cat-pill-general">GENERAL</span></td>
                                     <td><span class="hp-chip hp-chip-3"><i class="bi bi-lightning-fill"></i> 3 HP</span></td>
                                     <td>Baramati Circle</td>
                                     <td>Indapur</td>
-                                    <td>Nimgaon Ketki</td>
+                                    <td>Nimsakhar</td>
                                     <td><span class="source-pill source-pill-well"><i class="bi bi-droplet"></i> Well</span></td>
-                                    <td>70m / 30ft</td>
-                                    <td>150m</td>
-                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle"></i> No Shadow</span></td>
+                                    <td>30m / 5ft</td>
+                                    <td>50m</td>
+                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle"></i> Clear (Y)</span></td>
                                     <td>
                                         <div class="net-chips-group">
                                             <span class="net-chip net-chip-yes" title="Jio Available">JIO</span>
                                             <span class="net-chip net-chip-yes" title="Airtel Available">AIR</span>
                                             <span class="net-chip net-chip-yes" title="Vi Available">VI</span>
-                                            <span class="net-chip net-chip-no" title="BSNL Not Available">BSNL</span>
+                                            <span class="net-chip net-chip-yes" title="BSNL Available">BSNL</span>
                                         </div>
                                     </td>
-                                    <td class="text-muted">9359867215</td>
-                                    <td>Mr. Sanjay Tukaram Bhande</td>
+                                    <td class="text-muted">9356353245</td>
+                                    <td>Ms. Sangita Dashrath Ku</td>
                                     <td><span class="jsr-status-badge jsr-status-submitted"><i class="bi bi-check-circle-fill"></i> SYSTEM DETAILS SUBMITTED</span></td>
                                     <td class="text-center">
-                                        <button class="btn btn-sm btn-outline-primary py-1 px-2" onclick="openBeneficiaryModal('MT4420000546605', 'SACHIN BALU SHENDE', 'OBC', '3 HP', 'BARAMATI ZONE / BARAMATI CIRCLE', 'INDAPUR', 'NIMGAON KETKI', 'Well', '70m', '30ft', '20ft', '40 sq.ft', '150m', '18.0863433, 74.8986367', 'Mr. Sanjay Tukaram Bhande', 'Self', 'Y', 'Y', 'Y', 'N', '9359867215', '2025-10-07 16:41:51', 'SYSTEM DETAILS SUBMITTED')">
+                                        <button class="btn btn-sm btn-outline-primary py-1 px-2" onclick="openBeneficiaryModal('MT44205144', 'DADASO DASHRATH KULKARNI', 'GENERAL', '3 HP', 'BARAMATI ZONE / BARAMATI CIRCLE', 'INDAPUR', 'NIMSAKHAR', 'Well', '30m', '5ft', '20ft', '200 sq.ft', '50m', '18.1662400, 74.9125400', 'Ms. Sangita Dashrath Ku', 'Self (Dashrath K)', 'Y', 'Y', 'Y', 'Y', '9356353245', '2025-09-19 16:40:00', 'SYSTEM DETAILS SUBMITTED')">
                                             <i class="bi bi-eye"></i> View
                                         </button>
                                     </td>
@@ -1606,31 +1610,31 @@
                                 <tr data-circle="BARAMATI CIRCLE" data-hp="5" data-category="GENERAL" data-status="SYSTEM DETAILS SUBMITTED">
                                     <td class="sticky-col col-sr fw-bold text-muted">7</td>
                                     <td class="sticky-col col-phase">
-                                        <span class="fw-bold text-primary">MK21141120467</span>
+                                        <span class="fw-bold text-primary">MT44211832</span>
                                     </td>
-                                    <td class="fw-bold text-dark">Hirabai Viththal Kale</td>
+                                    <td class="fw-bold text-dark">DNYANESHWAR MILIND PHALKE</td>
                                     <td><span class="cat-pill cat-pill-general">GENERAL</span></td>
                                     <td><span class="hp-chip hp-chip-5"><i class="bi bi-lightning-fill"></i> 5 HP</span></td>
                                     <td>Baramati Circle</td>
-                                    <td>Walchandnagar Sub-Dn</td>
-                                    <td>Dikasal</td>
+                                    <td>Daund / Shirur</td>
+                                    <td>Boribhal</td>
                                     <td><span class="source-pill source-pill-borewell"><i class="bi bi-arrow-down-circle"></i> Borewell</span></td>
-                                    <td>70m / 70ft</td>
-                                    <td>100m</td>
-                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle"></i> No Shadow</span></td>
+                                    <td>70m / 20ft</td>
+                                    <td>700m</td>
+                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle"></i> Clear (Y)</span></td>
                                     <td>
                                         <div class="net-chips-group">
-                                            <span class="net-chip net-chip-no" title="Jio Not Available">JIO</span>
+                                            <span class="net-chip net-chip-yes" title="Jio Available">JIO</span>
                                             <span class="net-chip net-chip-yes" title="Airtel Available">AIR</span>
-                                            <span class="net-chip net-chip-no" title="Vi Not Available">VI</span>
-                                            <span class="net-chip net-chip-no" title="BSNL Not Available">BSNL</span>
+                                            <span class="net-chip net-chip-yes" title="Vi Available">VI</span>
+                                            <span class="net-chip net-chip-yes" title="BSNL Available">BSNL</span>
                                         </div>
                                     </td>
-                                    <td class="text-muted">7499471994</td>
-                                    <td>Mr. Rajendra Pandharinath Dehade</td>
+                                    <td class="text-muted">7385414112</td>
+                                    <td>Mr. Dattatraya Phalke</td>
                                     <td><span class="jsr-status-badge jsr-status-submitted"><i class="bi bi-check-circle-fill"></i> SYSTEM DETAILS SUBMITTED</span></td>
                                     <td class="text-center">
-                                        <button class="btn btn-sm btn-outline-primary py-1 px-2" onclick="openBeneficiaryModal('MK21141120467', 'Hirabai Viththal Kale', 'GENERAL', '5 HP', 'BARAMATI ZONE / BARAMATI CIRCLE', 'WALCHANDNAGAR SUB-DN', 'DIKASAL', 'Borewell', '70m', '70ft', '2ft', '1000 sq.ft', '100m', '18.3095317, 74.787725', 'Mr. Rajendra Pandharinath Dehade', 'Husband (Vitthal Kale)', 'N', 'Y', 'N', 'N', '7499471994', '2025-10-04 11:12:12', 'SYSTEM DETAILS SUBMITTED')">
+                                        <button class="btn btn-sm btn-outline-primary py-1 px-2" onclick="openBeneficiaryModal('MT44211832', 'DNYANESHWAR MILIND PHALKE', 'GENERAL', '5 HP', 'BARAMATI ZONE / BARAMATI CIRCLE', 'DAUND / SHIRUR', 'BORIBHAL', 'Borewell', '70m', '20ft', '7ft', '1000 sq.ft', '700m', '18.8412400, 74.3917400', 'Mr. Dattatraya Phalke', 'Relative (Milind Phalke)', 'Y', 'Y', 'Y', 'Y', '7385414112', '2025-09-20 14:10:00', 'SYSTEM DETAILS SUBMITTED')">
                                             <i class="bi bi-eye"></i> View
                                         </button>
                                     </td>
@@ -1946,13 +1950,13 @@
                             </div>
                         </div>
 
-                        <div class="d-flex align-items-center flex-wrap gap-2">
+                        <div class="table-header-controls">
                             <div class="table-search-wrap">
                                 <i class="bi bi-search search-icon"></i>
                                 <input type="text" id="searchTable2" class="table-search-input" placeholder="Search division or circle...">
                             </div>
-                            <span class="badge bg-primary text-white rounded-pill px-3 py-2 fw-semibold">
-                                <i class="bi bi-geo-alt-fill me-1"></i> 8 Sub-Divisions Tracked
+                            <span class="table-info-badge">
+                                <i class="bi bi-geo-alt-fill me-1 text-primary"></i> 8 Sub-Divisions Tracked
                             </span>
                             <button class="btn-table-action" onclick="exportTableToCSV('table-circle-progress-data', 'MSEDCL_Circle_Division_Summary.csv')" title="Export CSV">
                                 <i class="bi bi-file-earmark-arrow-down-fill text-success"></i> Export CSV
@@ -2224,7 +2228,7 @@
                             </div>
                         </div>
 
-                        <div class="d-flex align-items-center flex-wrap gap-2">
+                        <div class="table-header-controls">
                             <div class="table-search-wrap">
                                 <i class="bi bi-search search-icon"></i>
                                 <input type="text" id="searchTable3" class="table-search-input" placeholder="Search consumer, depth, coordinates...">
@@ -2298,93 +2302,93 @@
                                 </tr>
                                 <tr>
                                     <td class="sticky-col col-sr fw-bold text-muted">3</td>
-                                    <td class="sticky-col col-phase fw-bold text-primary">MK21141122619</td>
-                                    <td class="fw-bold text-dark">VAIJAYANTA PANDIT BANSUDE</td>
+                                    <td class="sticky-col col-phase fw-bold text-primary">MT44211019</td>
+                                    <td class="fw-bold text-dark">NAVNATH PANDIT RAUT</td>
                                     <td><span class="source-pill source-pill-well">Well</span></td>
-                                    <td><strong>30 Mtr</strong></td>
-                                    <td>20 Ft</td>
-                                    <td>30 Ft</td>
-                                    <td>400 Sq.Ft</td>
-                                    <td>60 Mtr</td>
-                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle-fill"></i> Clear</span></td>
-                                    <td>
-                                        <a href="https://www.google.com/maps?q=18.2224433,74.9051067" target="_blank" class="geo-tag" title="Open in Google Maps">
-                                            <i class="bi bi-geo-alt"></i> 18.2224, 74.9051
-                                        </a>
-                                    </td>
-                                    <td>Mr. Sharad Shahaji Dongare</td>
-                                </tr>
-                                <tr>
-                                    <td class="sticky-col col-sr fw-bold text-muted">4</td>
-                                    <td class="sticky-col col-phase fw-bold text-primary">MT4420000458711</td>
-                                    <td class="fw-bold text-dark">PARVATI BAPU SHINDE</td>
-                                    <td><span class="source-pill source-pill-well">Well</span></td>
-                                    <td><strong>50 Mtr</strong></td>
-                                    <td>13 Ft</td>
-                                    <td>40 Ft</td>
-                                    <td>250 Sq.Ft</td>
-                                    <td>190 Mtr</td>
-                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle-fill"></i> Clear</span></td>
-                                    <td>
-                                        <a href="https://www.google.com/maps?q=17.9871466,75.0031402" target="_blank" class="geo-tag" title="Open in Google Maps">
-                                            <i class="bi bi-geo-alt"></i> 17.9871, 75.0031
-                                        </a>
-                                    </td>
-                                    <td>Mr. Rajendra Nivrutti Phadtare</td>
-                                </tr>
-                                <tr>
-                                    <td class="sticky-col col-sr fw-bold text-muted">5</td>
-                                    <td class="sticky-col col-phase fw-bold text-primary">MT4420000463288</td>
-                                    <td class="fw-bold text-dark">NAVNATH MARUTI KOLEKAR</td>
-                                    <td><span class="source-pill source-pill-well">Well</span></td>
-                                    <td><strong>30 Mtr</strong></td>
+                                    <td><strong>40 Mtr</strong></td>
                                     <td>15 Ft</td>
-                                    <td>30 Ft</td>
-                                    <td>300 Sq.Ft</td>
-                                    <td>30 Mtr</td>
-                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle-fill"></i> Clear</span></td>
-                                    <td>
-                                        <a href="https://www.google.com/maps?q=18.2100867,74.983935" target="_blank" class="geo-tag" title="Open in Google Maps">
-                                            <i class="bi bi-geo-alt"></i> 18.2100, 74.9839
-                                        </a>
-                                    </td>
-                                    <td>Mr. Sharad Shahaji Dongare</td>
-                                </tr>
-                                <tr>
-                                    <td class="sticky-col col-sr fw-bold text-muted">6</td>
-                                    <td class="sticky-col col-phase fw-bold text-primary">MT4420000546605</td>
-                                    <td class="fw-bold text-dark">SACHIN BALU SHENDE</td>
-                                    <td><span class="source-pill source-pill-well">Well</span></td>
-                                    <td><strong>70 Mtr</strong></td>
-                                    <td>30 Ft</td>
-                                    <td>20 Ft</td>
-                                    <td>40 Sq.Ft</td>
-                                    <td>150 Mtr</td>
-                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle-fill"></i> Clear</span></td>
-                                    <td>
-                                        <a href="https://www.google.com/maps?q=18.0863433,74.8986367" target="_blank" class="geo-tag" title="Open in Google Maps">
-                                            <i class="bi bi-geo-alt"></i> 18.0863, 74.8986
-                                        </a>
-                                    </td>
-                                    <td>Mr. Sanjay Tukaram Bhande</td>
-                                </tr>
-                                <tr>
-                                    <td class="sticky-col col-sr fw-bold text-muted">7</td>
-                                    <td class="sticky-col col-phase fw-bold text-primary">MK21141120467</td>
-                                    <td class="fw-bold text-dark">Hirabai Viththal Kale</td>
-                                    <td><span class="source-pill source-pill-borewell">Borewell</span></td>
-                                    <td><strong>70 Mtr</strong></td>
-                                    <td>70 Ft</td>
-                                    <td>2 Ft</td>
-                                    <td>1,000 Sq.Ft</td>
+                                    <td>40 Ft</td>
+                                    <td>200 Sq.Ft</td>
                                     <td>100 Mtr</td>
                                     <td><span class="text-success fw-bold"><i class="bi bi-check-circle-fill"></i> Clear</span></td>
                                     <td>
-                                        <a href="https://www.google.com/maps?q=18.3095317,74.787725" target="_blank" class="geo-tag" title="Open in Google Maps">
-                                            <i class="bi bi-geo-alt"></i> 18.3095, 74.7877
+                                        <a href="https://www.google.com/maps?q=18.1752400,75.0013200" target="_blank" class="geo-tag" title="Open in Google Maps">
+                                            <i class="bi bi-geo-alt"></i> 18.1752, 75.0013
                                         </a>
                                     </td>
-                                    <td>Mr. Rajendra Pandharinath Dehade</td>
+                                    <td>Mr. Swami Gavali</td>
+                                </tr>
+                                <tr>
+                                    <td class="sticky-col col-sr fw-bold text-muted">4</td>
+                                    <td class="sticky-col col-phase fw-bold text-primary">MT44203112</td>
+                                    <td class="fw-bold text-dark">HANMANT BABAN TATHE</td>
+                                    <td><span class="source-pill source-pill-well">Well</span></td>
+                                    <td><strong>40 Mtr</strong></td>
+                                    <td>15 Ft</td>
+                                    <td>30 Ft</td>
+                                    <td>200 Sq.Ft</td>
+                                    <td>100 Mtr</td>
+                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle-fill"></i> Clear</span></td>
+                                    <td>
+                                        <a href="https://www.google.com/maps?q=18.1341400,74.9814400" target="_blank" class="geo-tag" title="Open in Google Maps">
+                                            <i class="bi bi-geo-alt"></i> 18.1341, 74.9814
+                                        </a>
+                                    </td>
+                                    <td>Ms. Priyanka Tathe</td>
+                                </tr>
+                                <tr>
+                                    <td class="sticky-col col-sr fw-bold text-muted">5</td>
+                                    <td class="sticky-col col-phase fw-bold text-primary">MT44192008</td>
+                                    <td class="fw-bold text-dark">NAVNATH DATTATRAY DESHMUKH</td>
+                                    <td><span class="source-pill source-pill-well">Well</span></td>
+                                    <td><strong>30 Mtr</strong></td>
+                                    <td>5 Ft</td>
+                                    <td>20 Ft</td>
+                                    <td>200 Sq.Ft</td>
+                                    <td>50 Mtr</td>
+                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle-fill"></i> Clear</span></td>
+                                    <td>
+                                        <a href="https://www.google.com/maps?q=18.2033600,74.9452800" target="_blank" class="geo-tag" title="Open in Google Maps">
+                                            <i class="bi bi-geo-alt"></i> 18.2033, 74.9452
+                                        </a>
+                                    </td>
+                                    <td>Mr. Chandrakant Bhimrao D</td>
+                                </tr>
+                                <tr>
+                                    <td class="sticky-col col-sr fw-bold text-muted">6</td>
+                                    <td class="sticky-col col-phase fw-bold text-primary">MT44205144</td>
+                                    <td class="fw-bold text-dark">DADASO DASHRATH KULKARNI</td>
+                                    <td><span class="source-pill source-pill-well">Well</span></td>
+                                    <td><strong>30 Mtr</strong></td>
+                                    <td>5 Ft</td>
+                                    <td>20 Ft</td>
+                                    <td>200 Sq.Ft</td>
+                                    <td>50 Mtr</td>
+                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle-fill"></i> Clear</span></td>
+                                    <td>
+                                        <a href="https://www.google.com/maps?q=18.1662400,74.9125400" target="_blank" class="geo-tag" title="Open in Google Maps">
+                                            <i class="bi bi-geo-alt"></i> 18.1662, 74.9125
+                                        </a>
+                                    </td>
+                                    <td>Ms. Sangita Dashrath Ku</td>
+                                </tr>
+                                <tr>
+                                    <td class="sticky-col col-sr fw-bold text-muted">7</td>
+                                    <td class="sticky-col col-phase fw-bold text-primary">MT44211832</td>
+                                    <td class="fw-bold text-dark">DNYANESHWAR MILIND PHALKE</td>
+                                    <td><span class="source-pill source-pill-borewell">Borewell</span></td>
+                                    <td><strong>70 Mtr</strong></td>
+                                    <td>20 Ft</td>
+                                    <td>7 Ft</td>
+                                    <td>1,000 Sq.Ft</td>
+                                    <td>700 Mtr</td>
+                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle-fill"></i> Clear</span></td>
+                                    <td>
+                                        <a href="https://www.google.com/maps?q=18.8412400,74.3917400" target="_blank" class="geo-tag" title="Open in Google Maps">
+                                            <i class="bi bi-geo-alt"></i> 18.8412, 74.3917
+                                        </a>
+                                    </td>
+                                    <td>Mr. Dattatraya Phalke</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -2406,7 +2410,7 @@
                             </div>
                         </div>
 
-                        <div class="d-flex align-items-center flex-wrap gap-2">
+                        <div class="table-header-controls">
                             <div class="table-search-wrap">
                                 <i class="bi bi-search search-icon"></i>
                                 <input type="text" id="searchTable4" class="table-search-input" placeholder="Search village, farmer, SIM...">
@@ -2475,29 +2479,29 @@
                                 <tr>
                                     <td class="sticky-col col-sr fw-bold text-muted">3</td>
                                     <td class="sticky-col col-phase fw-bold text-dark text-start">
-                                        Malewadi Palasdeo
+                                        Malwadi
                                         <div class="small text-muted fw-normal">Indapur (Baramati)</div>
                                     </td>
                                     <td class="text-start">
-                                        <div class="fw-bold text-dark">Vaijayanta Pandit Bansude</div>
-                                        <small class="text-primary font-monospace">#3779211611</small> &bull; <small class="text-muted">9850124789</small>
+                                        <div class="fw-bold text-dark">Navnath Pandit Raut</div>
+                                        <small class="text-primary font-monospace">#MT44211019</small> &bull; <small class="text-muted">9822451230</small>
                                     </td>
+                                    <td class="text-center"><span class="sig-quality-pill sig-pill-excellent"><i class="bi bi-reception-4"></i> Strong</span></td>
                                     <td class="text-center"><span class="sig-quality-pill sig-pill-good"><i class="bi bi-reception-3"></i> Good</span></td>
-                                    <td class="text-center"><span class="sig-quality-pill sig-pill-none"><i class="bi bi-x-circle"></i> None</span></td>
                                     <td class="text-center"><span class="sig-quality-pill sig-pill-excellent"><i class="bi bi-check-lg"></i> Yes</span></td>
-                                    <td class="text-center"><span class="sig-quality-pill sig-pill-none"><i class="bi bi-dash"></i> No</span></td>
+                                    <td class="text-center"><span class="sig-quality-pill sig-pill-excellent"><i class="bi bi-check-lg"></i> Yes</span></td>
                                     <td><span class="badge-carrier-jio"><i class="bi bi-sim-fill"></i> Jio M2M 4G</span></td>
                                     <td><span class="telemetry-status-pill"><span class="pulse-dot-online"></span> Live Online</span></td>
                                 </tr>
                                 <tr>
                                     <td class="sticky-col col-sr fw-bold text-muted">4</td>
                                     <td class="sticky-col col-phase fw-bold text-dark text-start">
-                                        Bawada
+                                        Navalwadi
                                         <div class="small text-muted fw-normal">Indapur (Baramati)</div>
                                     </td>
                                     <td class="text-start">
-                                        <div class="fw-bold text-dark">Parvati Bapu Shinde</div>
-                                        <small class="text-primary font-monospace">#3779193551</small> &bull; <small class="text-muted">9922195960</small>
+                                        <div class="fw-bold text-dark">Hanmant Baban Tathe</div>
+                                        <small class="text-primary font-monospace">#MT44203112</small> &bull; <small class="text-muted">9822156844</small>
                                     </td>
                                     <td class="text-center"><span class="sig-quality-pill sig-pill-excellent"><i class="bi bi-reception-4"></i> Strong</span></td>
                                     <td class="text-center"><span class="sig-quality-pill sig-pill-good"><i class="bi bi-reception-3"></i> Good</span></td>
@@ -2509,52 +2513,52 @@
                                 <tr>
                                     <td class="sticky-col col-sr fw-bold text-muted">5</td>
                                     <td class="sticky-col col-phase fw-bold text-dark text-start">
-                                        Warkute Bk.
+                                        Nimbhore
                                         <div class="small text-muted fw-normal">Indapur (Baramati)</div>
                                     </td>
                                     <td class="text-start">
-                                        <div class="fw-bold text-dark">Navnath Maruti Kolekar</div>
-                                        <small class="text-primary font-monospace">#3779192551</small> &bull; <small class="text-muted">Direct Self</small>
+                                        <div class="fw-bold text-dark">Navnath Dattatray Deshmukh</div>
+                                        <small class="text-primary font-monospace">#MT44192008</small> &bull; <small class="text-muted">9766541289</small>
                                     </td>
+                                    <td class="text-center"><span class="sig-quality-pill sig-pill-excellent"><i class="bi bi-reception-4"></i> Strong</span></td>
                                     <td class="text-center"><span class="sig-quality-pill sig-pill-good"><i class="bi bi-reception-3"></i> Good</span></td>
-                                    <td class="text-center"><span class="sig-quality-pill sig-pill-good"><i class="bi bi-reception-3"></i> Good</span></td>
-                                    <td class="text-center"><span class="sig-quality-pill sig-pill-none"><i class="bi bi-dash"></i> No</span></td>
-                                    <td class="text-center"><span class="sig-quality-pill sig-pill-none"><i class="bi bi-dash"></i> No</span></td>
+                                    <td class="text-center"><span class="sig-quality-pill sig-pill-excellent"><i class="bi bi-check-lg"></i> Yes</span></td>
+                                    <td class="text-center"><span class="sig-quality-pill sig-pill-excellent"><i class="bi bi-check-lg"></i> Yes</span></td>
                                     <td><span class="badge-carrier-airtel"><i class="bi bi-sim-fill"></i> Airtel IoT 4G</span></td>
                                     <td><span class="telemetry-status-pill"><span class="pulse-dot-online"></span> Live Online</span></td>
                                 </tr>
                                 <tr>
                                     <td class="sticky-col col-sr fw-bold text-muted">6</td>
                                     <td class="sticky-col col-phase fw-bold text-dark text-start">
-                                        Nimgaon Ketki
+                                        Nimsakhar
                                         <div class="small text-muted fw-normal">Indapur (Baramati)</div>
                                     </td>
                                     <td class="text-start">
-                                        <div class="fw-bold text-dark">Sachin Balu Shende</div>
-                                        <small class="text-primary font-monospace">#3779203671</small> &bull; <small class="text-muted">9359867215</small>
+                                        <div class="fw-bold text-dark">Dadaso Dashrath Kulkarni</div>
+                                        <small class="text-primary font-monospace">#MT44205144</small> &bull; <small class="text-muted">9356353245</small>
                                     </td>
                                     <td class="text-center"><span class="sig-quality-pill sig-pill-excellent"><i class="bi bi-reception-4"></i> Strong</span></td>
-                                    <td class="text-center"><span class="sig-quality-pill sig-pill-excellent"><i class="bi bi-reception-4"></i> Strong</span></td>
+                                    <td class="text-center"><span class="sig-quality-pill sig-pill-good"><i class="bi bi-reception-3"></i> Good</span></td>
                                     <td class="text-center"><span class="sig-quality-pill sig-pill-excellent"><i class="bi bi-check-lg"></i> Yes</span></td>
-                                    <td class="text-center"><span class="sig-quality-pill sig-pill-none"><i class="bi bi-dash"></i> No</span></td>
+                                    <td class="text-center"><span class="sig-quality-pill sig-pill-excellent"><i class="bi bi-check-lg"></i> Yes</span></td>
                                     <td><span class="badge-carrier-jio"><i class="bi bi-sim-fill"></i> Jio M2M 4G</span></td>
                                     <td><span class="telemetry-status-pill"><span class="pulse-dot-online"></span> Live Online</span></td>
                                 </tr>
                                 <tr>
                                     <td class="sticky-col col-sr fw-bold text-muted">7</td>
                                     <td class="sticky-col col-phase fw-bold text-dark text-start">
-                                        Dikasal
-                                        <div class="small text-muted fw-normal">Walchandnagar (Baramati)</div>
+                                        Boribhal
+                                        <div class="small text-muted fw-normal">Daund / Shirur (Baramati)</div>
                                     </td>
                                     <td class="text-start">
-                                        <div class="fw-bold text-dark">Hirabai Viththal Kale</div>
-                                        <small class="text-primary font-monospace">#3779211711</small> &bull; <small class="text-muted">7499471994</small>
+                                        <div class="fw-bold text-dark">Dnyaneshwar Milind Phalke</div>
+                                        <small class="text-primary font-monospace">#MT44211832</small> &bull; <small class="text-muted">7385414112</small>
                                     </td>
-                                    <td class="text-center"><span class="sig-quality-pill sig-pill-weak"><i class="bi bi-reception-1"></i> Weak</span></td>
                                     <td class="text-center"><span class="sig-quality-pill sig-pill-excellent"><i class="bi bi-reception-4"></i> Strong</span></td>
-                                    <td class="text-center"><span class="sig-quality-pill sig-pill-none"><i class="bi bi-dash"></i> No</span></td>
-                                    <td class="text-center"><span class="sig-quality-pill sig-pill-none"><i class="bi bi-dash"></i> No</span></td>
-                                    <td><span class="badge-carrier-airtel"><i class="bi bi-sim-fill"></i> Airtel IoT 4G</span></td>
+                                    <td class="text-center"><span class="sig-quality-pill sig-pill-excellent"><i class="bi bi-reception-4"></i> Strong</span></td>
+                                    <td class="text-center"><span class="sig-quality-pill sig-pill-excellent"><i class="bi bi-check-lg"></i> Yes</span></td>
+                                    <td class="text-center"><span class="sig-quality-pill sig-pill-excellent"><i class="bi bi-check-lg"></i> Yes</span></td>
+                                    <td><span class="badge-carrier-jio"><i class="bi bi-sim-fill"></i> Jio M2M 4G</span></td>
                                     <td><span class="telemetry-status-pill"><span class="pulse-dot-online"></span> Live Online</span></td>
                                 </tr>
                                 <tr>
