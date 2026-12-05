@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KLK Ventures (P) Ltd. | Vendor Empanelment Registration</title>
+<style>
+  :root {
+    --brand-red: #8d0202;
+    --brand-red-dark: #6c0202;
+    --brand-red-soft: #fdf2f2;
+    --primary: #1e4b9e;
+    --primary-hover: #163b7d;
+    --primary-soft: #eef4ff;
+    --ink: #111827;
+    --ink-2: #334155;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --line-strong: #cbd5e1;
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --success: #0f766e;
+    --success-bg: #ecfdf5;
+    --danger: #dc2626;
+    --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+    --shadow-md: 0 12px 32px -8px rgba(15, 23, 42, 0.1);
+    --radius-lg: 18px;
+    --radius-md: 11px;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      radial-gradient(circle at 0% 0%, rgba(141, 2, 2, 0.045) 0%, transparent 40%),
+      radial-gradient(circle at 100% 10%, rgba(30, 75, 158, 0.06) 0%, transparent 45%),
+      var(--bg);
+    font-family: "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Top Corporate Header */
+  .topbar {
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .topbar::before {
+    content: "";
+    display: block;
+    height: 3.5px;
+    background: linear-gradient(90deg, var(--brand-red) 0%, #b91c1c 35%, var(--primary) 100%);
+  }
+
+  .topbar-inner {
+    width: 96%;
+    max-width: 1840px;
+    margin: 0 auto;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .brand-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    padding: 4px 8px;
+    border-radius: 10px;
+    border: 1px solid #f1f5f9;
+  }
+
+  .brand-logo img {
+    height: 44px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+  }
+
+  .brand-divider {
+    width: 1px;
+    height: 34px;
+    background: var(--line);
+  }
+
+  .brand-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .brand-meta strong {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+
+  .brand-meta span {
+    font-size: 11.5px;
+    color: var(--muted);
+    font-weight: 500;
+  }
+
+  .topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .portal-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--brand-red-soft);
+    border: 1px solid #f5c2c2;
+    color: var(--brand-red);
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .portal-badge .dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--brand-red);
+  }
+
+  /* Main Page Container */
+  .page {
+    width: 96%;
+    max-width: 1840px;
+    margin: 0 auto;
+    padding: 14px 20px 24px;
+  }
+
+  .page-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 12px;
+  }
+
+  .page-head h1 {
+    margin: 0 0 2px;
+    font-size: 22px;
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+  }
+
+  .page-head p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    border-radius: 999px;
+    padding: 7px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ink-2);
+    white-space: nowrap;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .tag .req {
+    color: var(--danger);
+    font-weight: 700;
+  }
+
+  /* Main Form Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+  }
+
+  .card-top {
+    padding: 14px 24px;
+    background: linear-gradient(135deg, #f8fafc 0%, #eff4fc 100%);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .card-top-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 11px;
+  }
+
+  .card-top h2 {
+    margin: 0 0 2px;
+    font-size: 16.5px;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: -0.015em;
+  }
+
+  .required-note {
+    margin: 0;
+    color: var(--muted);
+    font-size: 12px;
+  }
+
+  .required-note span {
+    color: var(--danger);
+    font-weight: 700;
+  }
+
+  .progress-pill {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--primary);
+    background: #fff;
+    border: 1px solid #c7d7f4;
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+
+  /* Stepper */
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .step {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid var(--line);
+    background: #fff;
+    border-radius: 10px;
+    padding: 7px 11px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ink-2);
+    transition: all 0.2s ease;
+  }
+
+  .step b {
+    display: grid;
+    place-items: center;
+    flex: none;
+    background: #eef2f7;
+    color: var(--ink-2);
+    width: 23px;
+    height: 23px;
+    border-radius: 50%;
+    font-size: 11px;
+    font-weight: 700;
+    transition: all 0.2s ease;
+  }
+
+  .step.active {
+    border-color: #93c5fd;
+    background: #f8fbff;
+    color: var(--primary);
+  }
+
+  .step.active b {
+    background: var(--primary);
+    color: #fff;
+  }
+
+  .step.done {
+    border-color: #99f6e4;
+    background: var(--success-bg);
+    color: var(--success);
+  }
+
+  .step.done b {
+    background: var(--success);
+    color: #fff;
+  }
+
+  /* Form Body */
+  .form-body {
+    padding: 18px 24px 20px;
+  }
+
+  .section {
+    padding: 0 0 16px;
+    margin-bottom: 16px;
+    border-bottom: 1px dashed var(--line-strong);
+  }
+
+  .section-split {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 24px;
+    align-items: start;
+  }
+
+  .section-split .section {
+    border-bottom: 0;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  .section-split .section:first-child {
+    padding-right: 24px;
+    border-right: 1px dashed var(--line-strong);
+  }
+
+  .section-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  .section-badge {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    display: grid;
+    place-items: center;
+    flex: none;
+    border: 1px solid #dbeafe;
+  }
+
+  .section-head h3 {
+    margin: 0 0 1px;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+
+  .section-head p {
+    margin: 0;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+
+  .fields {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px 16px;
+    padding-top: 6px;
+  }
+
+  .fields.fields-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .fields.fields-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .fields.fields-scope {
+    grid-template-columns: 1.45fr 1fr;
+    align-items: start;
+  }
+
+  .field {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .field.full {
+    grid-column: 1 / -1;
+  }
+
+  /* Notched Top-Border Floating Label Style */
+  .field > label {
+    position: absolute;
+    top: -8px;
+    left: 14px;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    max-width: calc(100% - 28px);
+    margin: 0;
+    padding: 0 6px;
+    background: #fff;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #2563eb;
+    line-height: 1.25;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    pointer-events: none;
+    transition: color 0.18s ease;
+  }
+
+  .field:focus-within > label {
+    color: #1d4ed8;
+  }
+
+  label .req {
+    color: var(--danger);
+    font-weight: 700;
+  }
+
+  .field > label .opt {
+    margin-left: 4px;
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--muted);
+    background: #f1f5f9;
+    padding: 1px 7px;
+    border-radius: 999px;
+  }
+
+  input,
+  select,
+  textarea {
+    width: 100%;
+    border: 1.5px solid #dce3ee;
+    border-radius: 11px;
+    padding: 10px 14px;
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--ink);
+    background: #fff;
+    outline: none;
+    transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+  }
+
+  input,
+  select {
+    height: 44px;
+  }
+
+  select {
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23334155' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    padding-right: 38px;
+    appearance: none;
+  }
+
+  textarea {
+    height: 44px;
+    min-height: 44px;
+    padding: 11px 14px;
+    resize: vertical;
+    line-height: 1.4;
+  }
+
+  input:hover,
+  select:hover,
+  textarea:hover {
+    border-color: #b8c6db;
+  }
+
+  input:focus,
+  select:focus,
+  textarea:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.16);
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: #8b97ab;
+  }
+
+  .field-hint {
+    margin-top: 6px;
+    margin-left: 4px;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+
+  /* OTP Row */
+  .otp-card {
+    padding-top: 6px;
+  }
+
+  .otp-row {
+    display: flex;
+    gap: 10px;
+    align-items: stretch;
+  }
+
+  .otp-row input {
+    flex: 1;
+    min-width: 0;
+    letter-spacing: 0.18em;
+    font-weight: 600;
+  }
+
+  .otp-row button {
+    border: 1px solid var(--primary);
+    background: var(--primary-soft);
+    color: var(--primary);
+    border-radius: var(--radius-md);
+    padding: 0 20px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.18s ease;
+  }
+
+  .otp-row button:hover:not(:disabled) {
+    background: var(--primary);
+    color: #fff;
+  }
+
+  .otp-row button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  /* Status Alert */
+  .status-banner {
+    display: none;
+    align-items: center;
+    gap: 10px;
+    margin-top: 12px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 12.5px;
+    font-weight: 500;
+  }
+
+  .status-banner.show {
+    display: flex;
+  }
+
+  .status-banner.info {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1e40af;
+  }
+
+  .status-banner.success {
+    background: var(--success-bg);
+    border: 1px solid #a7f3d0;
+    color: var(--success);
+  }
+
+  .status-banner.error {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: var(--danger);
+  }
+
+  /* Agreement Box */
+  .agreement {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    padding: 10px 14px;
+    margin: 0;
+    background: #f8fafc;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    color: var(--ink-2);
+    font-size: 12.5px;
+    line-height: 1.45;
+    cursor: pointer;
+  }
+
+  .agreement input {
+    width: 18px;
+    height: 18px;
+    flex: none;
+    margin: 0;
+    accent-color: var(--primary);
+    cursor: pointer;
+  }
+
+  .agreement a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .agreement a:hover {
+    text-decoration: underline;
+  }
+
+  /* Form Actions */
+  .actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+  }
+
+  .actions-btns {
+    display: flex;
+    gap: 12px;
+    flex: none;
+  }
+
+  .btn {
+    border-radius: var(--radius-md);
+    padding: 11px 22px;
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid var(--line-strong);
+    background: #fff;
+    color: var(--ink-2);
+    transition: all 0.18s ease;
+  }
+
+  .btn:hover {
+    background: #f8fafc;
+    border-color: #94a3b8;
+  }
+
+  .btn.primary {
+    background: linear-gradient(135deg, var(--primary) 0%, #1d4ed8 100%);
+    border-color: var(--primary);
+    color: #fff;
+    box-shadow: 0 6px 16px -4px rgba(30, 75, 158, 0.35);
+  }
+
+  .btn.primary:hover {
+    background: linear-gradient(135deg, var(--primary-hover) 0%, #1e40af 100%);
+    transform: translateY(-1px);
+  }
+
+  /* Footer */
+  .page-footer {
+    margin-top: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 11.5px;
+    color: var(--muted);
+    padding: 0 4px;
+  }
+
+  /* Responsive */
+  @media (max-width: 1180px) {
+    .fields.fields-4 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section-split {
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .section-split .section:first-child {
+      padding-right: 0;
+      padding-bottom: 18px;
+      border-right: 0;
+      border-bottom: 1px dashed var(--line-strong);
+    }
+  }
+
+  @media (max-width: 900px) {
+    .steps {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .fields.fields-3 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .fields.fields-3 .field:last-child {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @media (max-width: 700px) {
+    .topbar-inner {
+      padding: 10px 14px;
+    }
+
+    .brand-logo img {
+      height: 36px;
+    }
+
+    .brand-divider,
+    .brand-meta {
+      display: none;
+    }
+
+    .page {
+      padding: 16px 12px 32px;
+    }
+
+    .page-head {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .page-head h1 {
+      font-size: 22px;
+    }
+
+    .card-top,
+    .form-body {
+      padding: 18px 16px;
+    }
+
+    .steps {
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .step {
+      font-size: 11.5px;
+      padding: 8px 10px;
+    }
+
+    .fields,
+    .fields.fields-4,
+    .fields.fields-3,
+    .fields.fields-scope {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .fields.fields-3 .field:last-child {
+      grid-column: auto;
+    }
+
+    textarea {
+      height: 82px;
+      min-height: 82px;
+    }
+
+    .field.full {
+      grid-column: auto;
+    }
+
+    .otp-row {
+      flex-direction: column;
+    }
+
+    .otp-row button {
+      height: 44px;
+    }
+
+    .actions {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    .actions-note {
+      text-align: center;
+    }
+
+    .actions-btns {
+      flex-direction: column-reverse;
+    }
+
+    .btn {
+      width: 100%;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#" aria-label="KLK Ventures Pvt. Ltd.">
+      <span class="brand-logo">
+        <img src="../images/KLK_logo.png" alt="KLK Ventures (P) Ltd Logo">
+      </span>
+      <span class="brand-divider"></span>
+      <span class="brand-meta">
+        <strong>KLK Ventures Pvt. Ltd.</strong>
+        <span>Partner &amp; Vendor Onboarding Portal</span>
+      </span>
+    </a>
+
+    <div class="topbar-right">
+      <span class="portal-badge"><span class="dot"></span> Vendor Registration</span>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <div class="page-head">
+    <div>
+      <h1>Vendor Empanelment Registration</h1>
+      <p>Complete the form below to apply as an authorized KLK Ventures partner, supplier, or installer.</p>
+    </div>
+    <span class="tag"><span class="req">*</span> Mandatory fields</span>
+  </div>
+
+  <main class="card">
+    <div class="card-top">
+      <div class="card-top-row">
+        <div>
+          <h2>Empanelment Application</h2>
+          <p class="required-note">Fields marked with <span>*</span> are required for verification and onboarding.</p>
+        </div>
+        <span class="progress-pill" id="progressText">Step 1 of 4</span>
+      </div>
+
+      <div class="steps" id="stepper">
+        <span class="step active" data-step="1"><b>1</b> Entity Details</span>
+        <span class="step" data-step="2"><b>2</b> Registration &amp; State</span>
+        <span class="step" data-step="3"><b>3</b> Work Scope &amp; Contact</span>
+        <span class="step" data-step="4"><b>4</b> OTP &amp; Agreement</span>
+      </div>
+    </div>
+
+    <form class="form-body" id="empanelmentForm" novalidate>
+      <!-- Section 1 -->
+      <section class="section" data-section="1">
+        <div class="section-head">
+          <span class="section-badge">01</span>
+          <div>
+            <h3>Entity Details</h3>
+            <p>Legal business structure and primary authorized contact person</p>
+          </div>
+        </div>
+        <div class="fields fields-4">
+          <div class="field">
+            <label for="entity">Type of Entity <span class="req">*</span></label>
+            <select id="entity" name="entity" required>
+              <option value="">-- Select Entity Type --</option>
+              <option>Individual/ Sole Proprietorship</option>
+              <option>Partnership</option>
+              <option>Limited Liability Partnership (LLP)</option>
+              <option>Private Limited Company</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="company">Company / Firm / Individual Name <span class="req">*</span></label>
+            <input id="company" name="company" placeholder="e.g., ABC Solar Solutions Pvt. Ltd." required>
+          </div>
+          <div class="field">
+            <label for="person">Contact Person Name <span class="req">*</span></label>
+            <input id="person" name="contact_person" placeholder="Enter full name of authorized representative" required>
+          </div>
+          <div class="field">
+            <label for="email">Official Email <span class="req">*</span></label>
+            <input type="email" id="email" name="email" placeholder="name@company.com" required>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2 -->
+      <section class="section" data-section="2">
+        <div class="section-head">
+          <span class="section-badge">02</span>
+          <div>
+            <h3>Registration &amp; Operating State</h3>
+            <p>Choose your empanelment role, operating state/UT, and GST details</p>
+          </div>
+        </div>
+        <div class="fields fields-3">
+          <div class="field">
+            <label for="register">Register to Become <span class="req">*</span></label>
+            <select id="register" name="register_to_become" required>
+              <option value="">-- Select Registration Type --</option>
+              <option>Supplier</option>
+              <option>Distributor</option>
+              <option>Installer</option>
+              <option>DLE</option>
+              <option>VLE</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="state">State / UT <span class="req">*</span></label>
+            <select id="state" name="state" required>
+              <option value="">-- Select State --</option>
+              <option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option>
+              <option>Bihar</option><option>Chhattisgarh</option><option>Goa</option>
+              <option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option>
+              <option>Jharkhand</option><option>Karnataka</option><option>Kerala</option>
+              <option>Madhya Pradesh</option><option>Maharashtra</option><option>Manipur</option>
+              <option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option>
+              <option>Odisha</option><option>Punjab</option><option>Rajasthan</option>
+              <option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option>
+              <option>Tripura</option><option>Uttar Pradesh</option><option>Uttarakhand</option>
+              <option>West Bengal</option><option>Andaman and Nicobar Islands</option><option>Chandigarh</option>
+              <option>Dadra and Nagar Haveli and Daman and Diu</option><option>Lakshadweep</option><option>Delhi</option>
+              <option>Puducherry</option><option>Ladakh</option><option>Jammu</option><option>Kashmir</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="gst">GSTIN Number <span class="opt">Optional</span></label>
+            <input id="gst" name="gst" placeholder="15-digit GSTIN (e.g., 07AAACR5055K1Z5)" maxlength="15" autocomplete="off">
+            <span class="field-hint">15-char alphanumeric GSTIN (leave blank if unregistered).</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-split">
+        <!-- Section 3 -->
+        <section class="section" data-section="3">
+          <div class="section-head">
+            <span class="section-badge">03</span>
+            <div>
+              <h3>Work Scope &amp; Contact Number</h3>
+              <p>Operational capabilities and mobile number for verification</p>
+            </div>
+          </div>
+          <div class="fields fields-scope">
+            <div class="field">
+              <label for="scope">Scope of Work <span class="req">*</span></label>
+              <textarea id="scope" name="scope_of_work" placeholder="Products, services, manpower, or regions covered..." required></textarea>
+            </div>
+            <div class="field">
+              <label for="contact">Mobile / Contact Number <span class="req">*</span></label>
+              <input type="tel" id="contact" name="contact" placeholder="10-digit mobile (e.g., 9876543210)" required pattern="[0-9+\-\s()]{10,15}">
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 4 -->
+        <section class="section" data-section="4">
+          <div class="section-head">
+            <span class="section-badge">04</span>
+            <div>
+              <h3>OTP Verification &amp; Agreement</h3>
+              <p>Verify mobile and accept terms to submit</p>
+            </div>
+          </div>
+          <div class="otp-card">
+            <div class="field">
+              <label for="otp">Enter OTP <span class="req">*</span></label>
+              <div class="otp-row">
+                <input id="otp" name="otp" inputmode="numeric" placeholder="4–6 digit OTP" required pattern="[0-9]{4,6}" maxlength="6">
+                <button type="button" id="sendOtp">Send OTP</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="status-banner" id="formStatus" role="status" aria-live="polite"></div>
+
+      <div class="actions">
+        <label class="agreement">
+          <input type="checkbox" id="terms" name="terms" required>
+          <span>I hereby agree to the <a href="https://register.etsnetwork.in/INSTALLATION%20AND%20COMMISIONING%20AGREEMENT.pdf" target="_blank" rel="noopener">Terms &amp; Conditions</a> (Installation and Commissioning Agreement) of KLK Ventures Pvt. Ltd. <span class="req">*</span></span>
+        </label>
+        <div class="actions-btns">
+          <button type="reset" class="btn">Reset Form</button>
+          <button type="submit" class="btn primary">Submit Empanelment</button>
+        </div>
+      </div>
+    </form>
+  </main>
+
+  <footer class="page-footer">
+    <span>© <span id="year">2026</span> KLK Ventures Pvt. Ltd. All rights reserved.</span>
+    <span>Vendor Empanelment &amp; Partner Onboarding</span>
+  </footer>
+</div>
+
+<script>
+  const form = document.getElementById('empanelmentForm');
+  const gstInput = document.getElementById('gst');
+  const otpInput = document.getElementById('otp');
+  const contactInput = document.getElementById('contact');
+  const termsInput = document.getElementById('terms');
+  const sendOtpBtn = document.getElementById('sendOtp');
+  const statusBanner = document.getElementById('formStatus');
+  const progressText = document.getElementById('progressText');
+  const stepEls = Array.from(document.querySelectorAll('#stepper .step'));
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  function showStatus(type, message) {
+    statusBanner.className = `status-banner show ${type}`;
+    statusBanner.textContent = message;
+  }
+
+  function clearStatus() {
+    statusBanner.className = 'status-banner';
+    statusBanner.textContent = '';
+  }
+
+  // Normalize GSTIN to uppercase alphanumeric
+  gstInput.addEventListener('input', () => {
+    gstInput.value = gstInput.value.toUpperCase().replace(/[^A-Z0-9]/g, '');
+  });
+
+  // Restrict OTP to digits only
+  otpInput.addEventListener('input', () => {
+    otpInput.value = otpInput.value.replace(/\D/g, '');
+  });
+
+  // Update stepper status dynamically based on section completion
+  function updateSteps() {
+    const sections = [1, 2, 3, 4];
+    let completedCount = 0;
+    let firstIncomplete = 4;
+
+    for (const num of sections) {
+      const sec = document.querySelector(`[data-section="${num}"]`);
+      const requiredFields = Array.from(sec.querySelectorAll('[required]'));
+      if (num === 4 && termsInput) requiredFields.push(termsInput);
+      const isComplete = requiredFields.every((el) => el.checkValidity());
+      const stepEl = stepEls[num - 1];
+
+      stepEl.classList.remove('active', 'done');
+      if (isComplete) {
+        stepEl.classList.add('done');
+        stepEl.querySelector('b').textContent = '✓';
+        completedCount++;
+      } else {
+        stepEl.querySelector('b').textContent = String(num);
+        if (firstIncomplete === 4 && !isComplete) {
+          firstIncomplete = num;
+        }
+      }
+    }
+
+    if (completedCount < 4) {
+      const nextStep = stepEls.find((el) => !el.classList.contains('done'));
+      if (nextStep) nextStep.classList.add('active');
+    }
+
+    const activeIdx = stepEls.findIndex((el) => el.classList.contains('active'));
+    const displayStep = completedCount === 4 ? 4 : (activeIdx >= 0 ? activeIdx + 1 : 1);
+    progressText.textContent = completedCount === 4 ? 'Ready to Submit' : `Step ${displayStep} of 4`;
+  }
+
+  form.addEventListener('input', updateSteps);
+  form.addEventListener('change', updateSteps);
+  form.addEventListener('reset', () => {
+    clearStatus();
+    clearInterval(otpTimer);
+    sendOtpBtn.disabled = false;
+    sendOtpBtn.textContent = 'Send OTP';
+    setTimeout(updateSteps, 0);
+  });
+
+  // Demo OTP send handler with countdown (replace with backend API call)
+  let otpTimer = null;
+  sendOtpBtn.addEventListener('click', () => {
+    if (!contactInput.checkValidity()) {
+      contactInput.reportValidity();
+      showStatus('error', 'Please enter a valid mobile number before requesting an OTP.');
+      return;
+    }
+
+    showStatus('info', `OTP request triggered for ${contactInput.value}. Connect your backend OTP API here.`);
+    let seconds = 30;
+    sendOtpBtn.disabled = true;
+    sendOtpBtn.textContent = `Resend (${seconds}s)`;
+
+    clearInterval(otpTimer);
+    otpTimer = setInterval(() => {
+      seconds--;
+      if (seconds <= 0) {
+        clearInterval(otpTimer);
+        sendOtpBtn.disabled = false;
+        sendOtpBtn.textContent = 'Send OTP';
+      } else {
+        sendOtpBtn.textContent = `Resend (${seconds}s)`;
+      }
+    }, 1000);
+  });
+
+  // Form submit handler (replace with backend API submission)
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    clearStatus();
+
+    if (gstInput.value && gstInput.value.length !== 15) {
+      showStatus('error', 'Please enter a valid 15-character GSTIN or leave the GST field empty.');
+      gstInput.focus();
+      return;
+    }
+
+    if (!form.reportValidity()) {
+      showStatus('error', 'Please fill in all required fields marked with * before submitting.');
+      return;
+    }
+
+    showStatus('success', 'Form validation passed! Connect your backend API endpoint to save this empanelment registration.');
+  });
+
+  updateSteps();
+</script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+  -H "Authorization: Bearer &lt;TOKEN&gt;"</code></pre>
+      </div>
+    </div>
+    <div class="endpoint-card">
+      <div class="endpoint-header">
+        <span class="badge badge-get">GET</span>
+        <span class="endpoint-path">/api/up/amc/dashboard/district</span>
+      </div>
+      <div class="endpoint-body">
+        <p><strong>Description:</strong> Returns UP district-wise SSL AMC progress counts (total lights, completed, pending).</p>
+        <pre><code>curl -X GET "http://localhost:5000/api/up/amc/dashboard/district" \
+  -H "Authorization: Bearer &lt;TOKEN&gt;"</code></pre>
+      </div>
+    </div>
+    <div class="endpoint-card">
+      <div class="endpoint-header">
+        <span class="badge badge-post">POST</span>
+        <span class="endpoint-path">/api/up/amc/approval/status</span>
+      </div>
+      <div class="endpoint-body">
+        <p><strong>Description:</strong> Approves or rejects an uploaded UP AMC document.</p>
+        <pre><code>curl -X POST "http://localhost:5000/api/up/amc/approval/status" \
+  -H "X-Portal-Api-Key: &lt;KEY&gt;" \
+  -H "X-Portal-Api-Secret: &lt;SECRET&gt;" \
+  -H "Content-Type: application/json" \
+  -d '{"id": "28", "approval_status": 1, "approval_remarks": "Approved by client."}'</code></pre>
+      </div>
+    </div>
+    <h2>4. UP Field Light AMC APIs</h2>
+    <p>Field technicians submit on-ground inspections via <code>POST /api/light-amc/store</code> with <code>state: "Uttar Pradesh"</code>.</p>
+    <div class="endpoint-card">
+      <div class="endpoint-header">
+        <span class="badge badge-post">POST</span>
+        <span class="endpoint-path">/api/light-amc/store</span>
+      </div>
+      <div class="endpoint-body">
+        <p><strong>Description:</strong> Submits physical inspection with GPS, inspection checklist, and photos.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
