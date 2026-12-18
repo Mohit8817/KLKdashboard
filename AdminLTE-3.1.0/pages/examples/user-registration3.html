@@ -1,0 +1,1448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KLK Ventures Pvt. Ltd. | Delhi Free Solar & PM Surya Ghar Enquiry</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --maroon: #8c1d2b;
+      --maroon-deep: #4d0c15;
+      --maroon-soft: #fbedee;
+      --gold: #c88a1e;
+      --gold-soft: #fef6e4;
+      --primary: #1e4b9e;
+      --primary-soft: #eef4ff;
+
+      --ink: #0f172a;
+      --ink-2: #334155;
+      --muted: #64748b;
+      --line: #e2e8f0;
+      --line-strong: #cbd5e1;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+
+      --success: #15803d;
+      --success-soft: #ecfdf3;
+      --danger: #b91c1c;
+      --danger-soft: #fef2f2;
+
+      --radius-xl: 20px;
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+      --shadow-card: 0 22px 48px -20px rgba(15, 23, 42, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ================= NAVBAR ================= */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .navbar::before {
+      content: "";
+      display: block;
+      height: 4px;
+      background: linear-gradient(90deg, var(--maroon) 0%, var(--gold) 55%, var(--primary) 100%);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px 10px;
+      border-radius: 10px;
+      background: #fff;
+      border: 1px solid var(--line);
+      min-height: 42px;
+    }
+
+    .brand-logo img {
+      height: 34px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+    }
+
+    .brand-fallback {
+      display: none;
+      font-weight: 800;
+      font-size: 15px;
+      color: var(--maroon);
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-2);
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--maroon);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      background: var(--maroon);
+      color: #fff !important;
+      font-size: 12.5px !important;
+      font-weight: 700 !important;
+      text-decoration: none;
+      box-shadow: 0 6px 16px -6px rgba(140, 29, 43, 0.55);
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .nav-cta:hover {
+      background: var(--maroon-deep);
+      transform: translateY(-1px);
+    }
+
+    /* ================= HERO + CONSULTATION FORM ================= */
+    .hero-section {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 12% 15%, rgba(200, 138, 30, 0.18), transparent 40%),
+        radial-gradient(circle at 90% 85%, rgba(30, 75, 158, 0.22), transparent 45%),
+        linear-gradient(135deg, #2a0810 0%, var(--maroon-deep) 45%, #16213e 100%);
+      color: #fff;
+      padding: 36px 0 46px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.95fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #fde68a;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .hero-left h1 {
+      margin: 0 0 10px;
+      font-size: 36px;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+    }
+
+    .hero-left h1 .accent {
+      color: #fde68a;
+    }
+
+    .hero-subsidy-box {
+      display: inline-block;
+      margin: 8px 0 12px;
+      padding: 12px 18px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(253, 230, 138, 0.35);
+      backdrop-filter: blur(6px);
+    }
+
+    .hero-subsidy-box strong {
+      display: block;
+      font-size: 22px;
+      font-weight: 800;
+      color: #fde68a;
+    }
+
+    .hero-subsidy-box small {
+      display: block;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.86);
+      margin-top: 2px;
+    }
+
+    .hero-desc {
+      margin: 0 0 20px;
+      font-size: 14.5px;
+      color: rgba(255, 255, 255, 0.88);
+      max-width: 580px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .stat-pill {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 14px;
+      padding: 13px 15px;
+    }
+
+    .stat-pill strong {
+      display: block;
+      font-size: 16px;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .stat-pill span {
+      display: block;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.78);
+      margin-top: 2px;
+    }
+
+    /* ================= HERO ENQUIRY FORM CARD ================= */
+    .form-card {
+      background: #ffffff;
+      color: var(--ink);
+      border-radius: var(--radius-xl);
+      padding: 24px 24px 20px;
+      box-shadow: 0 24px 54px -12px rgba(0, 0, 0, 0.42);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+    }
+
+    .form-card-top {
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .free-tag {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--success-soft);
+      color: var(--success);
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+
+    .form-card-top h2 {
+      margin: 0 0 4px;
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .form-card-top p {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 13px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    .field label {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-2);
+      margin-bottom: 5px;
+    }
+
+    .field label .hi {
+      font-family: "Noto Sans Devanagari", "Plus Jakarta Sans", sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .req {
+      color: var(--danger);
+    }
+
+    .opt {
+      font-size: 10.5px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      height: 41px;
+      border: 1.5px solid #dbe2ec;
+      border-radius: var(--radius-md);
+      padding: 8px 12px;
+      font-family: inherit;
+      font-size: 13px;
+      color: var(--ink);
+      background: #fcfcfd;
+      outline: none;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .field select {
+      cursor: pointer;
+      appearance: none;
+      padding-right: 34px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='%23334155' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 11px center;
+    }
+
+    .field input:focus,
+    .field select:focus {
+      background: #fff;
+      border-color: var(--maroon);
+      box-shadow: 0 0 0 3px rgba(140, 29, 43, 0.12);
+    }
+
+    .field input.is-invalid,
+    .field select.is-invalid {
+      border-color: var(--danger);
+      background: var(--danger-soft);
+    }
+
+    .err-msg {
+      display: none;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--danger);
+      margin-top: 3px;
+    }
+
+    .err-msg.show {
+      display: block;
+    }
+
+    .submit-btn {
+      width: 100%;
+      margin-top: 14px;
+      height: 46px;
+      border: none;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--maroon) 0%, var(--maroon-deep) 100%);
+      color: #fff;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 10px 22px -8px rgba(140, 29, 43, 0.55);
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+
+    .submit-btn:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+    }
+
+    .trust-row {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .trust-row span {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .trust-row b {
+      color: var(--success);
+    }
+
+    /* ================= SECTION COMMON ================= */
+    .section-block {
+      padding: 52px 0;
+    }
+
+    .section-block.white {
+      background: #fff;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 32px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--maroon-soft);
+      color: var(--maroon);
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .section-header p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    /* ================= BENEFITS GRID ================= */
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .benefit-card {
+      position: relative;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .benefit-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-card);
+      border-color: #d8c0c4;
+    }
+
+    .popular-tag {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      color: #92400e;
+      border: 1px solid #fde68a;
+      font-size: 10.5px;
+      font-weight: 800;
+    }
+
+    .benefit-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--maroon-soft);
+      color: var(--maroon);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .benefit-card h3 {
+      margin: 0 0 6px;
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .benefit-card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* ================= HOW IT WORKS (4 STEPS) ================= */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .step-card {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 22px 20px;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .step-card h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .step-card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* ================= ABOUT KLK VENTURES ================= */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .about-content p {
+      margin: 0 0 13px;
+      font-size: 14px;
+      color: var(--ink-2);
+    }
+
+    .about-side {
+      background: linear-gradient(155deg, var(--maroon-soft) 0%, #fff 60%);
+      border: 1px solid #f1d2d6;
+      border-radius: var(--radius-xl);
+      padding: 22px;
+    }
+
+    .about-side h4 {
+      margin: 0 0 12px;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--maroon);
+    }
+
+    .about-facts {
+      display: grid;
+      gap: 12px;
+    }
+
+    .fact-item {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .fact-item strong {
+      display: block;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .fact-item span {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* ================= JOURNEY TIMELINE (2016-2026) ================= */
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .timeline-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--maroon);
+      border-radius: 12px;
+      padding: 15px 17px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .year-pill {
+      flex-shrink: 0;
+      padding: 7px 12px;
+      border-radius: 10px;
+      background: var(--maroon);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .timeline-card h4 {
+      margin: 0;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .quote-banner {
+      margin-top: 26px;
+      text-align: center;
+      padding: 18px 22px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(90deg, var(--maroon-soft) 0%, var(--gold-soft) 100%);
+      border: 1px solid #ead8c0;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--maroon-deep);
+    }
+
+    /* ================= FAQ ACCORDION ================= */
+    .faq-list {
+      max-width: 860px;
+      margin: 0 auto;
+      display: grid;
+      gap: 10px;
+    }
+
+    .faq-item {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .faq-q {
+      width: 100%;
+      border: 0;
+      background: transparent;
+      padding: 16px 20px;
+      text-align: left;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      cursor: pointer;
+    }
+
+    .faq-q span:last-child {
+      font-size: 18px;
+      color: var(--maroon);
+      font-weight: 700;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item.open .faq-q span:last-child {
+      transform: rotate(45deg);
+    }
+
+    .faq-a {
+      display: none;
+      padding: 0 20px 16px;
+      font-size: 13.5px;
+      color: var(--ink-2);
+      border-top: 1px solid #f1f5f9;
+      padding-top: 12px;
+    }
+
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    /* ================= FOOTER ================= */
+    .site-footer {
+      background: #0f172a;
+      color: rgba(255, 255, 255, 0.78);
+      padding: 24px 0;
+      font-size: 12.5px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-inner strong {
+      color: #fff;
+    }
+
+    /* ================= MODAL ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.6);
+      backdrop-filter: blur(3px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.show {
+      display: flex;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 480px;
+      background: #fff;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.35);
+    }
+
+    .modal-top {
+      background: linear-gradient(135deg, var(--success) 0%, #166534 100%);
+      color: #fff;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .modal-check {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .modal-top h3 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    .modal-top p {
+      margin: 2px 0 0;
+      font-size: 12px;
+      opacity: 0.9;
+    }
+
+    .modal-body {
+      padding: 20px 24px;
+      font-size: 13px;
+      color: var(--ink-2);
+    }
+
+    .summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 16px;
+      font-size: 12.5px;
+    }
+
+    .summary-table td {
+      padding: 7px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .summary-table td:first-child {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .summary-table td:last-child {
+      color: var(--ink);
+      font-weight: 700;
+      text-align: right;
+    }
+
+    .modal-btn {
+      width: 100%;
+      height: 42px;
+      border: none;
+      border-radius: var(--radius-md);
+      background: var(--maroon);
+      color: #fff;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+      .benefits-grid,
+      .timeline-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .steps-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links a:not(.nav-cta) {
+        display: none;
+      }
+      .hero-left h1 {
+        font-size: 27px;
+      }
+      .form-grid,
+      .hero-stats,
+      .benefits-grid,
+      .steps-grid,
+      .timeline-grid {
+        grid-template-columns: 1fr;
+      }
+      .section-block {
+        padding: 36px 0;
+      }
+      .section-header h2 {
+        font-size: 23px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <span class="brand-logo">
+          <img
+            src="../images/KLK_logo.png"
+            alt="KLK Ventures Pvt. Ltd. Logo"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';"
+          />
+          <span class="brand-fallback">KLK VENTURES</span>
+        </span>
+        <span class="brand-text">
+          <strong>KLK Ventures Pvt. Ltd.</strong>
+          <span>30+ Years Energy Legacy • Delhi Solar Partner</span>
+        </span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#benefits">Benefits</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#about">About KLK</a>
+        <a href="#journey">Our Journey</a>
+        <a href="#faq">FAQ</a>
+        <a href="#consultation-form" class="nav-cta">Get Free Consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION WITH CONSULTATION FORM -->
+  <section class="hero-section" id="consultation-form">
+    <div class="container hero-grid">
+
+      <!-- Left Hero Content -->
+      <div class="hero-left">
+        <div class="hero-badge">&#9728; India's Trusted Solar Partner &bull; Delhi Free Solar &amp; PM Surya Ghar Yojana</div>
+        <h1>
+          Get a Rooftop Solar Panel <br />
+          <span class="accent">Save Up to 90% on Electricity Bills</span>
+        </h1>
+
+        <div class="hero-subsidy-box">
+          <strong>Get Up to ₹78,000 Subsidy</strong>
+          <small>*For 3kW residential rooftop solar installation under PM Surya Ghar Yojana + Delhi Solar Benefits</small>
+        </div>
+
+        <p class="hero-desc">
+          Switch to clean rooftop solar with <strong>KLK Ventures Pvt. Ltd.</strong> — an experienced MNRE/DISCOM-aligned solar manufacturer and installation partner. Book your free rooftop feasibility visit in Delhi today.
+        </p>
+
+        <div class="hero-stats">
+          <div class="stat-pill">
+            <strong>Up to 90% Savings</strong>
+            <span>Drastically cut monthly Delhi electricity bills</span>
+          </div>
+          <div class="stat-pill">
+            <strong>30+ Years Experience</strong>
+            <span>In-house Solar Panel &amp; Battery manufacturing</span>
+          </div>
+          <div class="stat-pill">
+            <strong>Expert Consultation</strong>
+            <span>Free site-visit &amp; rooftop feasibility check</span>
+          </div>
+          <div class="stat-pill">
+            <strong>500+ Installations</strong>
+            <span>Trusted across Residential, PSU &amp; Govt. projects</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Consultation Enquiry Form -->
+      <div class="form-card">
+        <div class="form-card-top">
+          <span class="free-tag">Free Consultation</span>
+          <h2>Contact Information <span style="font-size: 14px; font-weight: 600; color: var(--muted);">(संपर्क विवरण)</span></h2>
+          <p>Enter your name, mobile number, and email for scheme callback</p>
+        </div>
+
+        <form id="consultForm" action="#" method="POST" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="fullName">
+                <span>Full Name <span class="req">*</span></span>
+                <span class="hi">पूरा नाम</span>
+              </label>
+              <input type="text" id="fullName" name="full_name" placeholder="Enter your full name" required />
+              <span class="err-msg" id="err-fullName">Please enter your full name.</span>
+            </div>
+
+            <div class="field">
+              <label for="mobile">
+                <span>Mobile Number <span class="req">*</span></span>
+                <span class="hi">मोबाइल नंबर</span>
+              </label>
+              <input type="tel" id="mobile" name="mobile" maxlength="10" inputmode="numeric" placeholder="10-digit mobile number" required />
+              <span class="err-msg" id="err-mobile">Enter valid 10-digit mobile number.</span>
+            </div>
+
+            <div class="field">
+              <label for="email">
+                <span>Email Address <span class="opt">Optional</span></span>
+                <span class="hi">ईमेल</span>
+              </label>
+              <input type="email" id="email" name="email" placeholder="name@example.com" />
+              <span class="err-msg" id="err-email">Enter a valid email address.</span>
+            </div>
+
+            <div class="field">
+              <label for="address">
+                <span>Address <span class="req">*</span></span>
+                <span class="hi">पता</span>
+              </label>
+              <input type="text" id="address" name="address" placeholder="Enter your full Delhi address &amp; PIN" required />
+              <span class="err-msg" id="err-address">Please enter your address.</span>
+            </div>
+          </div>
+
+          <button type="submit" class="submit-btn">Get a Free Consultation &rarr;</button>
+
+          <div class="trust-row">
+            <span><b>&#10003;</b> 100% Free</span>
+            <span><b>&#10003;</b> No Obligation</span>
+            <span><b>&#10003;</b> KLK Ventures Verified</span>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BENEFITS OF GOING SOLAR -->
+  <section class="section-block" id="benefits">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Why Choose Solar?</span>
+        <h2>Benefits of Going Solar</h2>
+        <p>Join thousands of Indian households saving money while helping the environment</p>
+      </div>
+
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <span class="popular-tag">Most Popular</span>
+          <div class="benefit-icon">₹</div>
+          <h3>₹78,000 Subsidy</h3>
+          <p>Get a direct bank subsidy under PM Surya Ghar: Muft Bijli Yojana for residential rooftop solar systems.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">&#9889;</div>
+          <h3>Up to 90% Electricity Savings</h3>
+          <p>Drastically reduce your monthly electricity bills with reliable rooftop solar power generation.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">&#10003;</div>
+          <h3>Verified Installers</h3>
+          <p>Work directly with KLK Ventures' certified and experienced solar engineering &amp; installation experts.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">&#128179;</div>
+          <h3>Easy Financing</h3>
+          <p>Flexible EMI and low-interest solar loan options for hassle-free payments for eligible customers.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">&#9728;</div>
+          <h3>25+ Years Lifespan</h3>
+          <p>High-efficiency MNRE-approved solar panels backed by a 25+ year long-term performance warranty.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">&#127793;</div>
+          <h3>Eco-Friendly</h3>
+          <p>Reduce your carbon footprint and contribute directly toward a cleaner, greener Delhi and planet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section-block white" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Simple Process</span>
+        <h2>How It Works</h2>
+        <p>Get rooftop solar panels installed at your Delhi property in 4 simple steps</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">01</span>
+          <h3>Submit Your Details</h3>
+          <p>Fill out the simple consultation form with your Delhi address, pin code, and monthly electricity bill.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">02</span>
+          <h3>Free Site Visit &amp; Quote</h3>
+          <p>KLK Ventures engineers visit your rooftop for shadow analysis and prepare a custom solar proposal.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">03</span>
+          <h3>Subsidy &amp; DISCOM Paperwork</h3>
+          <p>We handle PM Surya Ghar registration, Delhi DISCOM feasibility, and net-metering approvals.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">04</span>
+          <h3>Go Solar!</h3>
+          <p>Fast installation with KLK solar panels, start generating free power, and receive subsidy directly in your bank.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT KLK VENTURES -->
+  <section class="section-block" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Solar Panel &mdash; KLK Ventures</span>
+        <h2>Why Choose Us? We Deliver the Best Solar Product Solutions You Can Trust</h2>
+        <p>Built on a 30+ year industrial legacy with advanced in-house manufacturing</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-content">
+          <p>
+            With over <strong>30 years of experience</strong> in the solar and renewable energy industry, <strong>KLK Ventures</strong> has grown from its roots as <em>&ldquo;K.L. Khanna Gears Industries,&rdquo;</em> originally known for manufacturing heavy industrial gears. Under the leadership of its visionary CEO, the company embarked on a transformative journey by diversifying into Renewable Energy, with a strong focus on Solar Solutions and Battery Manufacturing.
+          </p>
+          <p>
+            Innovation has always been at the core of KLK Ventures&rsquo; operations. In 2018, the company achieved a major milestone by launching a state-of-the-art battery manufacturing plant and an in-house testing facility &mdash; highlighting its unwavering commitment to quality and setting new industry benchmarks.
+          </p>
+          <p>
+            <strong>KLK Ventures Private Limited</strong> is recognized as a trusted energy solutions provider across Energy Storage, Efficient Lighting, and Solar Technology. With advanced manufacturing units in <strong>Noida (U.P.)</strong> and <strong>Bihar</strong>, KLK Ventures serves governments, PSUs, and private residential &amp; commercial customers across India.
+          </p>
+          <p>
+            Dedicated to energy efficiency and sustainability, our experienced workforce collaborates across the country offering consultancy, energy audits, monitoring systems, solar rooftop installations, and energy-efficient lighting solutions.
+          </p>
+        </div>
+
+        <aside class="about-side">
+          <h4>KLK Ventures At a Glance</h4>
+          <div class="about-facts">
+            <div class="fact-item">
+              <strong>30+ Years Legacy</strong>
+              <span>From K.L. Khanna Gears Industries to Renewable Energy</span>
+            </div>
+            <div class="fact-item">
+              <strong>Noida (U.P.) &amp; Bihar</strong>
+              <span>Advanced in-house Solar, Battery, Structure &amp; LED Units</span>
+            </div>
+            <div class="fact-item">
+              <strong>Govt., PSU &amp; Home Partner</strong>
+              <span>End-to-end solar EPC, testing &amp; rooftop execution</span>
+            </div>
+            <div class="fact-item">
+              <strong>Workforce Experienced</strong>
+              <span>Dedicated engineering, survey &amp; O&amp;M support teams</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE JOURNEY OF KLK VENTURES -->
+  <section class="section-block white" id="journey">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">The Journey of KLK Ventures</span>
+        <h2>Our Growth &amp; Manufacturing Milestones (2016 &ndash; 2026)</h2>
+        <p>From our humble beginnings to becoming a leading energy solutions partner, our journey is powered by vision, perseverance and trust.</p>
+      </div>
+
+      <div class="timeline-grid">
+        <div class="timeline-card">
+          <span class="year-pill">2016</span>
+          <h4>Began our journey in solar energy</h4>
+        </div>
+        <div class="timeline-card">
+          <span class="year-pill">2017</span>
+          <h4>Structure Manufacturing Unit</h4>
+        </div>
+        <div class="timeline-card">
+          <span class="year-pill">2018</span>
+          <h4>Expanded Operations &amp; Market Presence</h4>
+        </div>
+        <div class="timeline-card">
+          <span class="year-pill">2019</span>
+          <h4>LED Light Manufacturing Unit</h4>
+        </div>
+        <div class="timeline-card">
+          <span class="year-pill">2020</span>
+          <h4>Battery Manufacturing Unit</h4>
+        </div>
+        <div class="timeline-card">
+          <span class="year-pill">2023</span>
+          <h4>Solar Panel Manufacturing Unit</h4>
+        </div>
+        <div class="timeline-card">
+          <span class="year-pill">2024</span>
+          <h4>Water Pump Manufacturing Unit</h4>
+        </div>
+        <div class="timeline-card">
+          <span class="year-pill">2025</span>
+          <h4>Strengthened Capacity &amp; Wider Reach</h4>
+        </div>
+        <div class="timeline-card">
+          <span class="year-pill">2026</span>
+          <h4>RESCO and IPP</h4>
+        </div>
+      </div>
+
+      <div class="quote-banner">
+        &ldquo;Built on values. Driven by excellence. Focused on a sustainable future.&rdquo;
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section-block" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Got Questions?</span>
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything you need to know about going solar in Delhi with KLK Ventures</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button type="button" class="faq-q">
+            <span>What is PM Surya Ghar Yojana?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-a">
+            PM Surya Ghar: Muft Bijli Yojana is the Government of India&rsquo;s flagship rooftop solar scheme providing up to ₹78,000 direct bank subsidy for residential households installing 1 kW to 3 kW+ grid-connected rooftop solar systems.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q">
+            <span>Who qualifies for the solar subsidy?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-a">
+            Any Indian citizen owning a residential house/roof with a valid domestic electricity connection (such as BSES Rajdhani, BSES Yamuna, Tata Power Delhi, or NDMC in Delhi) and Aadhaar-linked bank account qualifies for the subsidy.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q">
+            <span>How much can I save on my electricity bill?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-a">
+            Depending on your system size (1 kW to 3 kW+), you can generate 120 to 360+ units of electricity every month and reduce your monthly electricity bills by up to 90% through net metering.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q">
+            <span>What is the installation timeline?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-a">
+            After site survey and DISCOM feasibility approval, physical rooftop solar installation by KLK Ventures typically takes 2 to 5 days, followed by net-meter inspection and subsidy disbursement.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q">
+            <span>Is financing available for solar installation?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-a">
+            Yes, collateral-free low-interest solar financing and easy EMI options are available through nationalized banks and partner NBFCs under the PM Surya Ghar portal for eligible homeowners.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q">
+            <span>What maintenance is required for solar panels?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-a">
+            Rooftop solar systems require minimal maintenance &mdash; simply cleaning the panel glass with water every 2&ndash;3 weeks keeps generation optimal. Panels carry a 25+ year performance warranty.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q">
+            <span>What subsidy is available for RWAs and Group Housing Societies under the PM-Surya Ghar: Muft Bijli Yojana?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-a">
+            Group Housing Societies (GHS) and Resident Welfare Associations (RWAs) are eligible for a central financial assistance of ₹18,000 per kW for common facilities (including EV charging) up to 500 kW capacity (at 3 kW per house).
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year">2026</span> <strong>KLK Ventures Private Limited</strong>. All rights reserved.</span>
+      <span>Delhi Free Solar Panel Scheme &bull; PM Surya Ghar Yojana Authorized Partner</span>
+    </div>
+  </footer>
+
+  <!-- SUCCESS MODAL -->
+  <div class="modal-backdrop" id="successModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-top">
+        <div class="modal-check">&#10003;</div>
+        <div>
+          <h3 id="modalTitle">Free Consultation Booked!</h3>
+          <p>KLK Ventures Pvt. Ltd. &mdash; Delhi Solar Enquiry</p>
+        </div>
+      </div>
+      <div class="modal-body">
+        <p style="margin-top: 0;">
+          Thank you! Our Delhi solar advisor from <strong>KLK Ventures Pvt. Ltd.</strong> will call you shortly to schedule your free rooftop visit.
+        </p>
+        <table class="summary-table">
+          <tr><td>Enquiry ID</td><td id="sumRefId">-</td></tr>
+          <tr><td>Full Name</td><td id="sumName">-</td></tr>
+          <tr><td>Mobile Number</td><td id="sumPhone">-</td></tr>
+          <tr><td>Email Address</td><td id="sumEmail">-</td></tr>
+          <tr><td>Address</td><td id="sumAddress">-</td></tr>
+        </table>
+        <button type="button" class="modal-btn" id="closeModalBtn">Done / New Enquiry</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // FAQ Accordion
+      document.querySelectorAll('.faq-q').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = btn.closest('.faq-item');
+          const wasOpen = item.classList.contains('open');
+          document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+          if (!wasOpen) item.classList.add('open');
+        });
+      });
+
+      // Form Sanitization & Validation
+      const form = document.getElementById('consultForm');
+      const mobileInput = document.getElementById('mobile');
+      const modal = document.getElementById('successModal');
+
+      mobileInput.addEventListener('input', () => {
+        mobileInput.value = mobileInput.value.replace(/\D/g, '').slice(0, 10);
+      });
+
+      function setError(id, show) {
+        const el = document.getElementById(id);
+        const err = document.getElementById('err-' + id);
+        if (el) el.classList.toggle('is-invalid', show);
+        if (err) err.classList.toggle('show', show);
+      }
+
+      form.querySelectorAll('input, select').forEach(el => {
+        el.addEventListener('input', () => setError(el.id, false));
+        el.addEventListener('change', () => setError(el.id, false));
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        let valid = true;
+        let firstBad = null;
+
+        const rules = [
+          ['fullName', v => v.trim().length >= 2],
+          ['mobile', v => /^[6-9]\d{9}$/.test(v)],
+          ['email', v => v.trim() === '' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim())],
+          ['address', v => v.trim().length >= 5]
+        ];
+
+        rules.forEach(([id, fn]) => {
+          const el = document.getElementById(id);
+          const ok = fn(el.value);
+          setError(id, !ok);
+          if (!ok) {
+            valid = false;
+            if (!firstBad) firstBad = el;
+          }
+        });
+
+        if (!valid) {
+          if (firstBad) firstBad.focus();
+          return;
+        }
+
+        const refId = 'KLK-DL-' + new Date().getFullYear() + '-' + Math.floor(1000 + Math.random() * 9000);
+        const emailVal = document.getElementById('email').value.trim();
+
+        document.getElementById('sumRefId').textContent = refId;
+        document.getElementById('sumName').textContent = document.getElementById('fullName').value.trim();
+        document.getElementById('sumPhone').textContent = '+91 ' + mobileInput.value;
+        document.getElementById('sumEmail').textContent = emailVal || 'Not provided';
+        document.getElementById('sumAddress').textContent = document.getElementById('address').value.trim();
+
+        modal.classList.add('show');
+      });
+
+      document.getElementById('closeModalBtn').addEventListener('click', function () {
+        modal.classList.remove('show');
+        form.reset();
+        form.querySelectorAll('.is-invalid').forEach(el => el.classList.remove('is-invalid'));
+        form.querySelectorAll('.err-msg.show').forEach(el => el.classList.remove('show'));
+      });
+    })();
+  </script>
+</body>
+</html>
